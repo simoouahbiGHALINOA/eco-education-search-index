@@ -1,24 +1,26 @@
-"""Run a synthetic activity ledger example."""
+"""Run an in-memory education catalog search example."""
 
-import gc
-import os
-from tempfile import mkstemp
+import json
 
 from . import EcoEducationSearchIndexStore
 
 
 def main() -> None:
-    descriptor, database = mkstemp(suffix=".sqlite")
-    os.close(descriptor)
-    try:
-        store = EcoEducationSearchIndexStore(database)
-        record = store.append({"kind": "activity", "status": "active"})
-        print(record)
-        print(f"verified={store.verify()}")
-    finally:
-        gc.collect()
-        if os.path.exists(database):
-            os.unlink(database)
+    store = EcoEducationSearchIndexStore(":memory:")
+    store.index_document(
+        {
+            "id": "course-python-foundations",
+            "kind": "course",
+            "title": "Python Foundations",
+            "description": "Build programming fundamentals through guided practice.",
+            "subject": "Computer Science",
+            "level": "beginner",
+            "cohort_id": "autumn-2026",
+            "tags": ["programming", "python"],
+        }
+    )
+    results = store.search("python programming", kind="course", level="beginner")
+    print(json.dumps(results, indent=2))
 
 
 if __name__ == "__main__":
