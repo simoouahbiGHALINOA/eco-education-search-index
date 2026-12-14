@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-education-search-index) | [README](https://github.com/simoouahbiGHALINOA/eco-education-search-index#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-education-search-index/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌊 Education Search Index
+
+**About 🚢:** Validated lexical search and weighted ranking for 🔎 education resources, courses, and cohorts. | ECO-SYS
+
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-education-search-index/](https://simoouahbighalinoa.github.io/eco-education-search-index/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧅
+
+🐧 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
